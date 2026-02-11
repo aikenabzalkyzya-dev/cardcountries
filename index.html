@@ -116,15 +116,6 @@
     <div class="search">
       <input type="text" id="search" placeholder="Search for a country..." />
     </div>
-
-    <select id="region">
-      <option value="">Filter by Region</option>
-      <option>Africa</option>
-      <option>Americas</option>
-      <option>Asia</option>
-      <option>Europe</option>
-      <option>Oceania</option>
-    </select>
   </div>
 
   <div id="countries" class="countries"></div>
@@ -162,18 +153,6 @@
     });
   }
 
-  search.oninput = () => {
-    const val = search.value.toLowerCase();
-    render(data.filter(c => c.name.toLowerCase().includes(val)));
-  };
-
-  region.onchange = () => {
-    if (region.value === "") {
-      render(data);
-    } else {
-      render(data.filter(c => c.region === region.value));
-    }
-  };
 </script>
 
 </body>
